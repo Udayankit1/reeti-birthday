@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#160d20">
+<title>For Reeti — A Little Universe of Us</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="grain"></div><div class="ambient a1"></div><div class="ambient a2"></div>
+<header class="top"><span>AN ALBUM OF US</span><span>02 · 12 · 2026</span></header>
+<main>
+<section class="screen hero active" id="welcome">
+  <div class="eyebrow">A LITTLE SURPRISE, MADE WITH LOVE</div>
+  <div class="heart-mark">♡</div>
+  <h1>For my<br><em>Reeti.</em></h1>
+  <p class="lead">Some stories are too beautiful to fit inside a message.<br>So I made you a little world to walk through.</p>
+  <button class="primary" id="begin">Open your surprise <span>✦</span></button>
+  <div class="tiny-note">Best experienced with sound on · Made just for you</div>
+</section>
+
+<section class="screen puzzle" id="puzzle">
+  <div class="step">CHAPTER 01 <span>01 / 04</span></div>
+  <div class="ornament">✧</div>
+  <h2>Every beautiful story<br>has a <em>beginning.</em></h2>
+  <p class="bodycopy">Ours has a place and a year that I will always keep close to my heart.</p>
+  <div class="question">Where did our first-meeting memory begin?</div>
+  <div class="answer-grid">
+    <button class="answer" data-answer="no">Somewhere in a dream</button>
+    <button class="answer correct" data-answer="yes">Kyota · Madhubani</button>
+    <button class="answer" data-answer="no">A random Sunday</button>
+  </div>
+  <p class="hint" id="hint">A little clue: a place in Madhubani, Bihar. ♡</p>
+</section>
+
+<section class="screen story" id="story">
+  <div class="step">CHAPTER 02 <span>02 / 04</span></div>
+  <div class="eyebrow">THE FIRST PAGE</div>
+  <h2>It began in <em>2017.</em></h2>
+  <p class="bodycopy">A first meeting. A moment that might have seemed ordinary then, but became a date worth remembering. Somewhere in Kyota, Madhubani, a story quietly found its first page.</p>
+  <div class="photo-feature"><img src="assets/memory-01.jpg" alt="Reeti, a favourite memory"><div class="photo-caption">The girl who makes ordinary moments feel special.</div></div>
+  <button class="primary next" data-next="memories">Turn the page <span>→</span></button>
+</section>
+
+<section class="screen memories" id="memories">
+  <div class="step">CHAPTER 03 <span>03 / 04</span></div>
+  <div class="eyebrow">LITTLE MOMENTS, BIG FEELINGS</div>
+  <h2>Then came the<br><em>little things.</em></h2>
+  <p class="bodycopy">WhatsApp conversations. Instagram moments. Snaps and screenshots saved because some smiles deserve to be kept a little longer.</p>
+  <div class="gallery" id="gallery"></div>
+  <button class="primary next" data-next="confession">There is more to our story <span>→</span></button>
+</section>
+
+<section class="screen confession" id="confession">
+  <div class="step">CHAPTER 04 <span>04 / 04</span></div>
+  <div class="eyebrow">THE MOMENT EVERYTHING CHANGED</div>
+  <h2>September gave us<br><em>our yes.</em></h2>
+  <div class="timeline">
+    <div class="event"><span class="date">04 SEP 2026</span><div><b>We found our way back to talking.</b><p>One conversation became another. And suddenly, talking to you became the best part of the day.</p></div></div>
+    <div class="event"><span class="date">17 SEP 2026</span><div><b>I told you how I felt.</b><p>I confessed. You said yes. And that little word became one of my favourite memories.</p></div></div>
+  </div>
+  <div class="big-heart">♥</div>
+  <button class="primary next" data-next="birthday">Open your birthday letter <span>→</span></button>
+</section>
+
+<section class="screen birthday" id="birthday">
+  <div class="eyebrow">TODAY IS YOUR DAY</div>
+  <div class="sparkle">✧ ✦ ✧</div>
+  <h1>Happy Birthday,<br><em>my baby.</em></h1>
+  <p class="lead">Reeti, you are my favourite person,<br>my happiest thought, my everything.</p>
+  <div class="letter">
+    <div class="letter-top">A LETTER FROM ANKIT <span>♡</span></div>
+    <p>My Reeti,</p>
+    <p>I don't know if words will ever be enough to explain how much you mean to me. From that first meeting in 2017 to finding our way back to each other in September 2026, every little chapter has become precious to me.</p>
+    <p>Thank you for saying yes, for being you, and for bringing so much happiness into my world. I hope this year gives you a thousand reasons to smile, dreams that come true, and all the love your heart can hold.</p>
+    <p>Whatever comes next, I want to keep making memories with you — one little moment at a time.</p>
+    <p class="signature">Forever cheering for you,<br><em>Your Ankit</em> ♥</p>
+  </div>
+  <div class="final-line">I would choose you. Again and again. In every lifetime.</div>
+  <button class="secondary" id="replay">↻ Relive our little story</button>
+  <button class="music" id="music">♫ Play a little birthday tune</button>
+</section>
+</main>
+<footer>MADE WITH ALL MY LOVE · ANKIT ♡ REETI</footer>
+<audio id="song" loop src="https://cdn.pixabay.com/audio/2022/10/25/audio_946b2f0e4d.mp3"></audio>
+<script src="script.js"></script>
+</body></html>
